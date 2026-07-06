@@ -1,0 +1,13 @@
+TASK 1 KA ANSWER/
+
+ANS1.A Python list is like a container/box jisme hum ek se zyada cheezein ek sath rakh sakte hain.3 main baatein yaad rakho:List [] brackets se banti haiExample: fruits = ["apple", "banana", "mango"]Order hota haiPehli item index 0 pe, dusri index 1 pe hoti hai.fruits[0] = appleChange kar sakte hainBaad me items add, remove ya update kar sakte hain.
+
+
+ANS2. programmers list is liye use karte hain taake kaam aasan ho jaye.1 Code chhota ho jata hai
+Agar 100 naam rakhne hain to 100 alag variables banana pareinge: name1, name2, name3...
+List me sirf 1 variable: names = ["Ali", "Sara", "Ahmed", ...].
+
+ANS3.Student ke Naam ki ListSchool me teacher ke paas class ke sab students ke naam hote hain.
+Wo 1 list banati hai: students = ["Ali", "umer", "Ahmed", "ABISH"]
+Is se wo attendance lena, result nikalna, ya sab ko message bhejna aasan ho jata hai.
+Agar alag alag variable banaye to bohot mushkil ho jaye.

@@ -1,0 +1,9 @@
+TASK 3
+	ANSWER   . 1. List me kitne items hain?
+Jawab: 5 items hain2. Index 0 pe kya hai?
+Jawab: "APPLE"3. Index 2 pe kya hai?
+Jawab: "MANGO"4. Last item kya hai?
+Jawab: "GRAPES"   FRUITS[-1] se bhi milega5. "BANANA" kis index pe hai?
+Jawab: Index 1 pe6. len(FRUITS) ka output kya hoga?
+Jawab: 57. FRUITS[1:3] ka output kya hoga?
+Jawab: ["BANANA", "MANGO"]

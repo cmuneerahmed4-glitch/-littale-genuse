@@ -1,0 +1,14 @@
+TASK 2 
+ANSWERS 	1. ORDERED - Tarteeb wali
+List me har item ka apna number/index hota hai. Items jis tarteeb me daale jate hain usi tarteeb me rehte hain.Example:pythonstudents = ["Ali", "Sara", "Ahmed"]
+print(students[1]) # Output: SaraYahan Sara hamesha index 1 pe hi rahega.
+		
+			2. MUTABLE - Badli ja sakti hai
+List banane ke baad hum uske andar items ko change, add ya delete kar sakte hain.Example:pythonfruits = ["apple", "banana"]
+fruits[0] = "mango" # apple ko mango kar diya
+fruits.append("orange") # naya fruit add kiya
+print(fruits) # Output: ['mango', 'banana', 'orange']
+
+		3. ALLOWS DUPLICATE VALUES - Duplicate allowed hain
+Ek hi value list me kitni baar bhi aa sakti hai.Example:pythonmarks = [85, 90, 85, 70, 90]
+print(marks) # Output: [85, 90, 85, 70, 90]Yahan 85 aur 90 dono 2-2 baar hain.

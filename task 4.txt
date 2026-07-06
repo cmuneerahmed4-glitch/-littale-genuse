@@ -1,0 +1,11 @@
+. append() ka Maqsad
+Purpose: List ke akhir me naya data add karnaJab humein list me cheezein ek ke baad ek jama karni hon.Real life example:Shopping list me naya item sab se neeche likhnapythontodo = ["namaz", "nashta"]
+todo.append("college")
+# ['namaz', 'nashta', 'college']2. insert() ka Maqsad
+Purpose: List me kisi khas jagah pe data add karnaJab tarteeb important ho aur beech me kuch add karna ho.Real life example:Line me beech me kisi ko khara karnapythonstudents = ["Ali", "Sara"]
+students.insert(1, "Ahmed") # index 1 pe Ahmed ko bitha diya
+# ['Ali', 'Ahmed', 'Sara']3. remove() ka Maqsad
+Purpose: List se kisi specific item ko naam se delete karnaJab humein pata ho kya delete karna hai, index nahi pata.Real life example:Shopping list se "cheeni" kaat denapythongrocery = ["doodh", "cheeni", "atta"]
+grocery.remove("cheeni")
+# ['doodh', 'atta']3no ka Farq in 1 line:
+append() = Add at END insert() = Add at SPECIFIC POSITION  remove() = DELETE by NAME
